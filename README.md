@@ -2,7 +2,7 @@
 
 # openwrt-opera-proxy
 
-Мультиинстансная версия [здесь](https://github.com/PaWill68/openwrt-opera-proxy-mgr)
+Мульти-инстансная версия [здесь](https://github.com/PaWill68/openwrt-opera-proxy-mgr)\
 Пакеты для OpenWrt: [opera-proxy](https://github.com/Alexey71/opera-proxy) (локальный HTTP/SOCKS5-прокси через Opera VPN),
 веб-интерфейс LuCI и русская локализация. Всё собирается автоматически в GitHub Actions.
 
