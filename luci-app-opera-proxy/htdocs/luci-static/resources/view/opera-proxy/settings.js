@@ -250,6 +250,12 @@ return L.Class.extend({
         o.rmempty = true;
         o.description = _('Number of repeated discover requests to aggregate and deduplicate (default 1)');
 
+        o = ss.taboption('general', form.Value, 'discover_csv', _('Discover CSV file'));
+        o.datatype = 'string';
+        o.placeholder = '/root/proxies.csv';
+        o.rmempty = true;
+        o.description = _('Read proxy endpoints from a CSV file instead of the SurfEasy discover API (default "/root/proxies.csv")');
+        
         o = ss.taboption('general', form.ListValue, 'verbosity', _('Verbosity'));
         o.value('10', _('10 - debug'));
         o.value('20', _('20 - info'));
