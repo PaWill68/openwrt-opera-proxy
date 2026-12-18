@@ -56,6 +56,7 @@ start_service() {
     _opt init_retries               -init-retries
     _opt init_retry_interval        -init-retry-interval
     _opt discover_repeat            -discover-repeat
+    _opt discover_csv               -discover-csv
     _opt verbosity                  -verbosity
 
     # API
