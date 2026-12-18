@@ -618,3 +618,12 @@ msgstr ""
 #: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/diag.js:204
 msgid "Service command line"
 msgstr ""
+
+################################################################################
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js:253
+msgid "Discover CSV file"
+msgstr ""
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js:257
+msgid "Read proxy endpoints from a CSV file instead of the SurfEasy discover API (default \"/root/proxies.csv\")"
+msgstr ""
